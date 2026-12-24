@@ -1,4 +1,4 @@
-# Portfólio: legendagem (streaming e TV). Atualizado em 2026-11-06.
+# Portfólio: legendagem (streaming e TV). Atualizado em 2026-12-24.
 # Padrão de imagem: pôster vertical oficial, de preferência com título em português; sempre citar a emissora/plataforma.
 # `status: aguardando` = trabalho feito, fora do site até o lançamento.
 # `trabalho.descricao`: frase completa exibida na ficha (substitui papel + episódios).
@@ -96,6 +96,21 @@
   sinopse: "Edição especial em três episódios do anime baseado nos romances de Akumi Agitogi. Enquanto Miyo e Kiyoka se preparam para o casamento, a vida a dois ganha outro rumo quando Miyo reencontra, numa aula de culinária, uma antiga colega do primário, que lhe oferece um amuleto para trazer ainda mais felicidade."
   link: "https://www.netflix.com/br/title/81564905"
   capa: "audiovisual/netflix_meu-casamento-feliz_pt.jpg"   # pôster da série com título em PT (JustWatch BR), recortado na proporção das outras
+
+- id: a-historia-nao-contada
+  grupo: netflix
+  titulo: "A História Não Contada"
+  titulo_original: "不为人知的故事 (Bu Wei Ren Zhi De Gu Shi) · The Story Untold"
+  emissora: "Youku"
+  plataforma: "Netflix"
+  ano: 2026
+  estreia_netflix: "2026-12-17"
+  genero: "drama romântico (policial)"
+  creditos: {obra_original: "romance de Twentine", direcao: "Lian Yi Qi", elenco: ["Huang Xuan", "Gina Jin", "Shawn Yue"]}
+  trabalho: {ano: 2026, par: "EN>PT-BR", papel: "legendagem", descricao: "Legendagem dos episódios 3, 6, 9, 12, 15, 18 e 21"}
+  sinopse: "Depois de uma missão infiltrado contra um grupo do narcotráfico, um policial ferido deixa a corporação e passa a dirigir um táxi em busca de uma vida discreta. Ele se apaixona por uma restauradora de antiguidades com um passado difícil, mas os segredos e as ameaças da antiga investigação voltam a cercá-lo."
+  link: "https://www.netflix.com/br/title/83395697"
+  # sem capa: nenhum pôster vertical com título em PT disponível ainda; usa o card padronizado
 
 # ---------- Gemini Media (EN>PT-BR, TV por assinatura, 2012–2013) ----------
 
