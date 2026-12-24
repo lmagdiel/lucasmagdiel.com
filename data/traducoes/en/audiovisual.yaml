@@ -35,6 +35,18 @@ meu-casamento-feliz-especial:
   trabalho: {papel: "subtitling", descricao: "Subtitling of special episodes 14 to 16 of season 2"}
   sinopse: "A three-episode special of the anime based on Akumi Agitogi's novels. As Miyo and Kiyoka prepare for their wedding, life together takes a new turn when Miyo runs into an old elementary school classmate at a cooking class, who offers her a charm meant to bring her even more happiness."
 
+a-historia-nao-contada:
+  creditos: {obra_original: "novel by Twentine"}
+  genero: "romantic drama (crime)"
+  trabalho: {papel: "subtitling", descricao: "Subtitling of episodes 3, 6, 9, 12, 15, 18, and 21"}
+  sinopse: "After an undercover mission against a drug trafficking ring, a wounded police officer leaves the force and starts driving a taxi, hoping for a quiet life. He falls for an antique restorer with a troubled past, but the secrets and threats of the old investigation close in on him again."
+
+boogie-woogie:
+  creditos: {roteiro: "Shin Adachi and Tsuyoshi Sakurai"}
+  genero: "musical drama (asadora)"
+  trabalho: {papel: "subtitling", descricao: "Subtitling of episodes 82 to 101"}
+  sinopse: "An NHK morning drama inspired by singer and actress Shizuko Kasagi. Raised in Osaka, Suzuko Hanada joins a revue company as a girl and, after the war, becomes one of Japan's biggest stars singing boogie-woogie."
+
 # ---------- Gemini Media (EN>PT-BR, pay TV, 2012–2013) ----------
 
 top-gear:

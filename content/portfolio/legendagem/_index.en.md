@@ -4,8 +4,8 @@ description: "Subtitles for streaming and TV since 2012, from English and Spanis
 grupos:
   - id: netflix
     ordenar: estreia_netflix   # estreia na Netflix com legenda em PT, mais recente primeiro
-    titulo: "Japanese dramas on Netflix"
-    texto: "Portuguese subtitles produced for TransPerfect Media. The original is in Japanese; the client provides English subtitles as a pivot language."
+    titulo: "Asian dramas on Netflix"
+    texto: "Portuguese subtitles produced for TransPerfect Media. The original is in Japanese or Chinese; the client provides English subtitles as a pivot language."
   - id: gemini
     titulo: "Pay TV, 2012–2013"
     texto: "Subtitle translation and timing from English for Gemini Media, on BBC programs and shows from other channels aired on Brazilian pay TV."

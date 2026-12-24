@@ -1,4 +1,4 @@
-# Portfólio: legendagem (streaming e TV). Atualizado em 2026-11-06.
+# Portfólio: legendagem (streaming e TV). Atualizado em 2026-12-24.
 # Padrão de imagem: pôster vertical oficial, de preferência com título em português; sempre citar a emissora/plataforma.
 # `status: aguardando` = trabalho feito, fora do site até o lançamento.
 # `trabalho.descricao`: frase completa exibida na ficha (substitui papel + episódios).
@@ -96,6 +96,36 @@
   sinopse: "Edição especial em três episódios do anime baseado nos romances de Akumi Agitogi. Enquanto Miyo e Kiyoka se preparam para o casamento, a vida a dois ganha outro rumo quando Miyo reencontra, numa aula de culinária, uma antiga colega do primário, que lhe oferece um amuleto para trazer ainda mais felicidade."
   link: "https://www.netflix.com/br/title/81564905"
   capa: "audiovisual/netflix_meu-casamento-feliz_pt.jpg"   # pôster da série com título em PT (JustWatch BR), recortado na proporção das outras
+
+- id: a-historia-nao-contada
+  grupo: netflix
+  titulo: "A História Não Contada"
+  titulo_original: "不为人知的故事 (Bu Wei Ren Zhi De Gu Shi) · The Story Untold"
+  emissora: "Youku"
+  plataforma: "Netflix"
+  ano: 2026
+  estreia_netflix: "2026-12-17"
+  genero: "drama romântico (policial)"
+  creditos: {obra_original: "romance de Twentine", direcao: "Lian Yi Qi", elenco: ["Huang Xuan", "Gina Jin", "Shawn Yue"]}
+  trabalho: {ano: 2026, par: "EN>PT-BR", papel: "legendagem", descricao: "Legendagem dos episódios 3, 6, 9, 12, 15, 18 e 21"}
+  sinopse: "Depois de uma missão infiltrado contra um grupo do narcotráfico, um policial ferido deixa a corporação e passa a dirigir um táxi em busca de uma vida discreta. Ele se apaixona por uma restauradora de antiguidades com um passado difícil, mas os segredos e as ameaças da antiga investigação voltam a cercá-lo."
+  link: "https://www.netflix.com/br/title/83395697"
+  capa: "audiovisual/netflix_a-historia-nao-contada.jpg"   # pôster oficial (título em inglês; sem arte com título em PT), JustWatch BR, recortado na proporção das outras
+
+- id: boogie-woogie
+  grupo: netflix
+  titulo: "Boogie Woogie"
+  titulo_original: "ブギウギ (Bugiugi) · Morning Drama Series Boogie Woogie"
+  emissora: "NHK"
+  plataforma: "Netflix"
+  ano: "2023–2024"
+  estreia_netflix: "2026-12-06"
+  genero: "drama musical (asadora)"
+  creditos: {roteiro: "Shin Adachi e Tsuyoshi Sakurai", elenco: ["Shuri", "Tsuyoshi Kusanagi", "Koshi Mizukami"]}
+  trabalho: {ano: 2026, par: "EN>PT-BR", papel: "legendagem", descricao: "Legendagem dos episódios 82 a 101"}
+  sinopse: "Novela matinal da NHK inspirada na cantora e atriz Shizuko Kasagi. Criada em Osaka, Suzuko Hanada entra para uma companhia de revista ainda menina e, depois da guerra, se torna uma das grandes estrelas do Japão cantando boogie-woogie."
+  link: "https://www.netflix.com/br/title/82747773"
+  capa: "audiovisual/netflix_boogie-woogie.jpg"   # pôster oficial da NHK (JustWatch BR), recortado na proporção das outras
 
 # ---------- Gemini Media (EN>PT-BR, TV por assinatura, 2012–2013) ----------
 
