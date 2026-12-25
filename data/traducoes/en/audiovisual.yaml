@@ -4,44 +4,65 @@
 # ---------- Netflix via TransPerfect Media ----------
 
 aprendendo-a-amar:
+  titulo: "Learning to Love"
+  titulo_br: "Aprendendo a Amar"
+  titulo_original: "愛の、がっこう。 (Ai no, Gakkō)"
   genero: "romantic drama"
   trabalho: {papel: "subtitling", descricao: "Subtitling of the complete series (11 episodes)"}
   sinopse: "A high school teacher raised in a strict family meets a young man who works as a host at a nightclub and can barely read or write. She starts giving him private lessons in secret, and their growing closeness stirs jealousy and disapproval around them."
 
 assumindo-as-redeas:
+  titulo: "Passing the Reins"
+  titulo_br: "Assumindo as Rédeas"
+  titulo_original: "ザ・ロイヤルファミリー (The Royal Family)"
   creditos: {obra_original: "novel by Kazumasa Hayami"}
   genero: "drama (horse racing, family)"
   trabalho: {papel: "subtitling", descricao: "Subtitling of the complete series (10 episodes)"}
   sinopse: "In 2011, a disheartened accountant is called in to audit a company's horse racing division and ends up as secretary to its founder, a racehorse owner. The series follows two decades of family conflict and the quest to win the Arima Kinen, one of Japan's biggest races."
 
 ate-a-camiseta-secar:
+  titulo: "Until the T-shirt Dries"
+  titulo_br: "Até a Camiseta Secar"
+  titulo_original: "Tシャツが乾くまで"
   genero: "drama"
   trabalho: {papel: "subtitling", descricao: "Subtitling of the complete series (10 episodes)"}
   sinopse: "Sakiko's married life falls apart after a summer accident that also involves another couple. Amid the upheaval, a secret kept by her husband comes to light, and the series follows how everyone involved copes with the loss and the revelation."
 
 o-que-voce-vai-fazer-ieyasu:
+  titulo: "What Will You Do, Ieyasu?"
+  titulo_br: "O Que Você Vai Fazer, Ieyasu?"
   genero: "historical drama (taiga drama)"
   trabalho: {papel: "subtitling", descricao: "Subtitling of the complete series (48 episodes) in 2026"}
   sinopse: "An NHK taiga drama following Matsudaira Motoyasu, later Tokugawa Ieyasu, through the wars of the Sengoku period. Pressed by allies and rivals, the insecure young lord must make decisions that will determine his clan's survival and, later, the founding of the Tokugawa shogunate."
 
 the-13-lords-of-the-shogun:
+  titulo: "The 13 Lords of the Shogun"
+  titulo_br: "Os 13 Senhores do Xogunato"
+  titulo_original: "鎌倉殿の13人 (Kamakura-dono no Jūsan-nin)"
   genero: "historical drama (taiga drama)"
   trabalho: {papel: "subtitling", descricao: "Subtitling of the complete series (48 episodes) in 2026"}
   sinopse: "An NHK taiga drama about Hojo Yoshitoki, a vassal of Minamoto no Yoritomo in the late 12th century. From the uprising against the Taira to the founding of the Kamakura shogunate, he goes from second son of a provincial family to member of the council of thirteen vassals and, through alliances, betrayals and succession disputes, reaches the heart of warrior power."
 
 meu-casamento-feliz-especial:
+  titulo: "My Happy Marriage: Special Episodes"
+  titulo_br: "Meu Casamento Feliz: Episódios Especiais"
+  titulo_original: "わたしの幸せな結婚 特別篇 (Watashi no Shiawase na Kekkon Tokubetsu-hen)"
   creditos: {obra_original: "novels by Akumi Agitogi"}
   genero: "anime (romance, period fantasy)"
   trabalho: {papel: "subtitling", descricao: "Subtitling of special episodes 14 to 16 of season 2"}
   sinopse: "A three-episode special of the anime based on Akumi Agitogi's novels. As Miyo and Kiyoka prepare for their wedding, life together takes a new turn when Miyo runs into an old elementary school classmate at a cooking class, who offers her a charm meant to bring her even more happiness."
 
 a-historia-nao-contada:
+  titulo: "The Story Untold"
+  titulo_br: "A História Não Contada"
+  titulo_original: "不为人知的故事 (Bu Wei Ren Zhi De Gu Shi)"
   creditos: {obra_original: "novel by Twentine"}
   genero: "romantic drama (crime)"
   trabalho: {papel: "subtitling", descricao: "Subtitling of episodes 3, 6, 9, 12, 15, 18, and 21"}
   sinopse: "After an undercover mission against a drug trafficking ring, a wounded police officer leaves the force and starts driving a taxi, hoping for a quiet life. He falls for an antique restorer with a troubled past, but the secrets and threats of the old investigation close in on him again."
 
 boogie-woogie:
+  titulo_original: "ブギウギ (Bugiugi)"
   creditos: {roteiro: "Shin Adachi and Tsuyoshi Sakurai"}
   genero: "musical drama (asadora)"
   trabalho: {papel: "subtitling", descricao: "Subtitling of episodes 82 to 101"}
